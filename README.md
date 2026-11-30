@@ -95,6 +95,10 @@ jupyter notebook CarPricePrediction.ipynb
 
 ---------
 
-## Made for SDP Course- Machine learning (SEM 3)
+## Contributors
+- Akshata Chettiar
+- Kaveesh Kadirvel
+
+## Made for SDP Course- Machine learning (SEM 2)
 
  Add a Star ⭐ if u find this interesting!!
