@@ -1,6 +1,3 @@
-# Car_Price_Prediction
----
-
 # 🚗 Car Price Prediction - ML Project
 
 This project predicts the selling price of a car based on various features using Machine Learning techniques. It is designed as a supervised regression problem and uses Python with libraries like Pandas, Scikit-Learn, and Matplotlib for data handling, training, and visualization.
@@ -99,3 +96,5 @@ jupyter notebook CarPricePrediction.ipynb
 ---------
 
 ## Made for SDP Course- Machine learning (SEM 3)
+
+ Add a Star ⭐ if u find this interesting!!
