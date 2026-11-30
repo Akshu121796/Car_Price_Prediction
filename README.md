@@ -97,3 +97,5 @@ jupyter notebook CarPricePrediction.ipynb
 (Include in `requirements.txt`)
 
 ---------
+
+## Made for SDP Course- Machine learning (SEM 3)
